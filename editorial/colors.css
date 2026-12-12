@@ -1,19 +1,27 @@
-/* Shared palette for the editorial site and the standalone audit page. */
+/* Shared light palette for the editorial site and the standalone audit page. */
 :root {
-  --paper: #fefdfc;
-  --ink: #242824;
-  --muted: #686b63;
-  --copper: #8a452e;
-  --copper-hover: #713720;
-  --caramel: #d9a777;
-  --caramel-hover: #e8c39e;
-  --line: #dedad2;
-  --white: #fffdfa;
-  --tint: #eeebe3;
-  --surface: #e9e5dc;
-  --dark-surface: #30372c;
-  --dark-line: #596653;
-  --on-dark-muted: #c6c9c0;
-  --soft-accent: #e5cbb8;
-  --error: #a12626;
+  --warm-cream: #F5F0E8;
+  --charcoal: #282925;
+  --butter-yellow: #FFFCBB;
+  --soft-ivory: #FFFEF8;
+  --warm-gray: #7C7B73;
+  --near-white: #FEFDFC;
+  --paper: var(--near-white);
+  --ink: var(--charcoal);
+  /* Darken the supplied warm gray slightly for small, readable text. */
+  --muted: #6B6A62;
+  /* Legacy accent token names are retained for compatibility. */
+  --copper: var(--charcoal);
+  --copper-hover: #4D4E47;
+  --caramel: var(--warm-cream);
+  --caramel-hover: var(--soft-ivory);
+  --line: #DEDAD2;
+  --white: var(--soft-ivory);
+  --tint: var(--soft-ivory);
+  --surface: var(--warm-cream);
+  --dark-surface: #3D3E38;
+  --dark-line: #686960;
+  --on-dark-muted: #D5D2C8;
+  --soft-accent: var(--warm-cream);
+  --error: #A12626;
 }
