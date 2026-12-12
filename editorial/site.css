@@ -20,3 +20,10 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--serif);font-weight:400}h1{fon
 .threads-scroll{max-height:520px;overflow-y:auto;overscroll-behavior-y:contain;scrollbar-gutter:stable;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-right:12px;scrollbar-color:var(--warm-gray) var(--paper);scrollbar-width:thin}.threads-scroll:focus-visible{outline:2px solid var(--copper);outline-offset:5px}.threads-scroll-hint{font-size:.7rem;color:var(--muted);margin:0 0 15px}.thread-post{padding:23px 0;border-bottom:1px solid var(--line)}.thread-post:last-child{border-bottom:0}.thread-post-meta{display:flex;justify-content:space-between;gap:15px;font-size:.72rem;line-height:1.5}.thread-post-meta a{color:var(--muted);font-size:.65rem}.thread-text{font-size:.91rem;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75;margin:14px 0}.thread-media img,.thread-media video{display:block;width:100%;height:auto;border-radius:4px;margin-top:12px}.threads-connection-note{border:1px dashed var(--line);padding:30px 24px;background:var(--tint)}.threads-connection-note h3{font-size:1.65rem}.threads-connection-note p:last-child{font-size:.85rem;color:var(--muted);margin-bottom:0}.updates-grid:has(>.newsletter-card:only-child){grid-template-columns:1fr}.updates-grid>.newsletter-card:only-child{max-width:750px;width:100%;margin:auto}
 @media(max-width:800px){.threads-scroll{max-height:480px}.thread-post-meta{font-size:.68rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Homepage newsletter editions: separate signup forms, with responsive embeds. */
+.newsletter-edition{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
+.newsletter-edition h3{font-size:1.65rem;margin:0 0 8px}
+.newsletter-edition>p{font-size:.82rem;color:var(--muted);margin:0 0 12px;line-height:1.7}
+.newsletter-edition .newsletter-embed{margin-top:16px}
+.newsletter-edition>p.newsletter-help{font-size:.7rem;margin:10px 0 0}
