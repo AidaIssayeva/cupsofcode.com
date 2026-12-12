@@ -24,7 +24,7 @@
 }
 
 .ai-shift .serif {
-  color: var(--lime);
+  color: inherit;
 }
 
 .ai-thesis .lead {
@@ -759,8 +759,10 @@ dialog::backdrop {
 .button:hover{background:var(--copper-hover);border-color:var(--copper-hover)}
 .button.lime{background:var(--caramel);border-color:var(--caramel);color:var(--ink)}
 .button.lime:hover{background:var(--caramel-hover);border-color:var(--caramel-hover)}
-.eyebrow,.serif{color:var(--copper)}
-.ai-shift .eyebrow,.ai-shift .serif,.calc-result .eyebrow,.closing .eyebrow,.closing .serif{color:var(--caramel)}
+.eyebrow{color:var(--copper)}
+.ai-shift .eyebrow,.calc-result .eyebrow,.closing .eyebrow{color:var(--caramel)}
+.serif,.ai-shift .serif,.closing .serif{color:inherit}
+:is(h1,h2,h3,h4,h5,h6) .serif{color:inherit;text-decoration-line:underline;text-decoration-color:var(--butter-yellow);text-decoration-thickness:.17em;text-underline-offset:.10em;text-decoration-skip-ink:none}
 .panel-bottom p,.ai-cards p,.ai-result>span,.calc-result .cost-desc,.calc-result .result-grid span,.calc-result .chart-labels,.calc-result .estimate-note,.closing p:last-child{color:var(--on-dark-muted)}
 .company-logo span{color:var(--muted)}
 .input-wrap,dialog input,dialog textarea{background:var(--white);color:var(--ink)}
