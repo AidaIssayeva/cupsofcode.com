@@ -27,3 +27,17 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--serif);font-weight:400}h1{fon
 .newsletter-edition>p{font-size:.82rem;color:var(--muted);margin:0 0 12px;line-height:1.7}
 .newsletter-edition .newsletter-embed{margin-top:16px}
 .newsletter-edition>p.newsletter-help{font-size:.7rem;margin:10px 0 0}
+
+/* Homepage experiments: an accessible, horizontally scrollable card strip. */
+.experiment-scroll-hint{margin:0 0 12px;color:var(--muted);font-size:.72rem;line-height:1.5}
+.experiment-scroll-hint span{margin-left:6px}
+.experiment-cards-grid.experiment-cards-scroll{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:clamp(300px,38%,420px);gap:24px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x proximity;scroll-padding-inline:8px;padding:8px 8px 18px;scrollbar-width:auto;scrollbar-color:var(--warm-gray) var(--surface)}
+.experiment-cards-scroll>.experiment-preview{min-width:0;scroll-snap-align:start}
+.experiment-cards-scroll:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+.experiment-cards-scroll::-webkit-scrollbar{height:10px}
+.experiment-cards-scroll::-webkit-scrollbar-track{background:var(--surface);border-radius:6px}
+.experiment-cards-scroll::-webkit-scrollbar-thumb{background:var(--warm-gray);border:2px solid var(--surface);border-radius:6px}
+@media(max-width:800px){.experiment-cards-grid.experiment-cards-scroll{grid-auto-columns:min(86%,370px);gap:16px}}
+/* Yellow is a decorative accent on the dark reading-list feature, not a text color. */
+.feature-lead .feedback-illustration i{background:var(--butter-yellow,#FFFCBB)}
+.feature-lead .feedback-illustration i:after{border-color:var(--butter-yellow,#FFFCBB)}
